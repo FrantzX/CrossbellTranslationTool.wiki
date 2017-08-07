@@ -1,0 +1,385 @@
+|Scena File|Location|
+|-+-|
+|00sys.bin||
+|a0000.bin|Crossbell City|
+|a0000_1.bin|Crossbell City|
+|a0000_2.bin|Crossbell City|
+|a0001.bin|Crossbell City|
+|a0002.bin|Crossbell City|
+|a0003.bin||
+|a0004.bin|Crossbell City|
+|a0005.bin|Crossbell City|
+|b0100.bin||
+|b0101.bin||
+|c0000.bin|Station Street|
+|c000b.bin|Station Street|
+|c0010.bin|Crossbell Station|
+|c0100.bin|Central Square|
+|c0100_1.bin|Central Square|
+|c010b.bin|Central Square|
+|c0110.bin|Special Support Section|
+|c011b.bin|Special Support Section|
+|c0120.bin|Special Support Section|
+|c012b.bin|Special Support Section|
+|c0130.bin|Special Support Section|
+|c013b.bin|Special Support Section|
+|c0140.bin|Orbal Store <Genten>|
+|c014b.bin|Orbal Store <Genten>|
+|c0150.bin|Cafe Restaurant <Vingt Sept>|
+|c015b.bin||
+|c0170.bin|Department Store <Times>|
+|c017b.bin|Department Store <Times>|
+|c0180.bin|Department Store <Times>|
+|c018b.bin|Department Store <Times>|
+|c018d.bin|Department Store <Times>|
+|c0200.bin|West Street|
+|c020b.bin|West Street|
+|c0210.bin|Bakery Cafe <Morges>|
+|c021b.bin|Bakery Cafe <Morges>|
+|c0220.bin|Grimwood Law Office|
+|c022b.bin|Grimwood Law Office|
+|c0240.bin|<Villa Raisins> Apartments|
+|c024b.bin|<Villa Raisins> Apartments|
+|c0250.bin|<Bellheim> Apartments|
+|c025b.bin|<Bellheim> Apartments|
+|c0300.bin|Residential Street|
+|c030b.bin|Residential Street|
+|c0310.bin|Chairman MacDowell's Residence|
+|c031b.bin|Chairman MacDowell's Residence|
+|c0320.bin|Crossbell City - Residence|
+|c032b.bin|Crossbell City - Residence|
+|c0330.bin|Hayworths Residence|
+|c033b.bin|Hayworths Residence|
+|c0340.bin|Crossbell City - Residence|
+|c034b.bin|Crossbell City - Residence|
+|c0350.bin|Crossbell City - Residence|
+|c035b.bin|Crossbell City - Residence|
+|c0360.bin|Crossbell City - Residence|
+|c0400.bin|Entertainment District|
+|c040b.bin|Entertainment District|
+|c040d.bin|Entertainment District|
+|c0410.bin|Troupe <Arc-en-ciel>|
+|c0420.bin|Troupe <Arc-en-ciel>|
+|c0450.bin|<Hotel Millennium>|
+|c0470.bin|Casino House <Barca>|
+|c0490.bin|Exclusive Club <Neue Blanc>|
+|c0500.bin|Back Street|
+|c050b.bin|Back Street|
+|c0510.bin|Revache & Co.|
+|c0570.bin|Jazz Bar <Galante>|
+|c0580.bin|Antique Shop <Imelda>|
+|c0593.bin|Crimson Co.|
+|c0597.bin|Revache & Co.|
+|c0800.bin|Crossbell Station|
+|c1000.bin|East Street|
+|c1000_1.bin|East Street|
+|c1000_2.bin|East Street|
+|c100b.bin|East Street|
+|c1010.bin|Bracer Guild - Crossbell Branch|
+|c1020.bin|Fisherman's Guild|
+|c1030.bin|The Old Dragon Inn|
+|c1040.bin|<Acacia> Apartments|
+|c1050.bin|Crossbell City|
+|c1100.bin|Governmental District|
+|c110b.bin|Governmental District|
+|c110d.bin|Governmental District|
+|c1110.bin|Crossbell City Hall|
+|c1120.bin|Crossbell City Hall|
+|c1130.bin|The City Library|
+|c1150.bin|Crossbell State Police Department|
+|c115d.bin|Crossbell State Police Department|
+|c1160.bin|Crossbell State Police Department|
+|c1170.bin|Crossbell State Police Department|
+|c1200.bin|Waterfront Area|
+|c120b.bin|Waterfront Area|
+|c120d.bin|Waterfront Area|
+|c1210.bin|Heiyue Trade Company|
+|c121d.bin|Heiyue Trade Company|
+|c1220.bin|Crossbell News Agency|
+|c122b.bin|Crossbell News Agency|
+|c1300.bin|International Bank of Crossbell|
+|c130b.bin|International Bank of Crossbell|
+|c1310.bin|IBC - Entrance|
+|c1320.bin|IBC - Terminal Room|
+|c1330.bin|International Bank of Crossbell|
+|c1340.bin|IBC - 16F|
+|c1400.bin|Downtown|
+|c140b.bin|Downtown|
+|c140d.bin|Downtown|
+|c1410.bin|Pool Bar <Trinity>|
+|c1420.bin|Live House <Ignis>|
+|c1430.bin|<Guillaume Factory>|
+|c1440.bin|<Neinvalli>|
+|c1450.bin|Apartments <Lotus Heights>|
+|c1460.bin|Apartments <Maison Imelda>|
+|c1500.bin|Orchis Tower|
+|c150b.bin|Orchis Tower|
+|c1510.bin|Orchis Tower - 1F|
+|c1520.bin|Orchis Tower|
+|c1530.bin|Orchis Tower - 34F|
+|c153b.bin|Orchis Tower - 34F|
+|c1540.bin|Orchis Tower - 35F|
+|c1550.bin|Orchis Tower - 36F|
+|c1560.bin|Orchis Tower - 20F|
+|c1580.bin|Orchis Tower - Central Lower Layer|
+|c1581.bin|Orchis Tower - Central Lower Layer|
+|c1582.bin|Orchis Tower - Central Upper Layer|
+|c1583.bin|Orchis Tower - 20F|
+|c1584.bin|Orchis Tower - Emergency Stairs|
+|c1600.bin|Orchis Tower - Rooftop|
+|e0010.bin||
+|e0111.bin|Crossbell City|
+|e0410.bin|Orbal Train|
+|e0510.bin|Water Bus|
+|e2010.bin|Crossbell City|
+|e2110.bin|Crossbell City|
+|e3000.bin|Water Bus|
+|e3020.bin|Merkabah|
+|e3020_1.bin||
+|e302b.bin||
+|e3110.bin||
+|e3210.bin||
+|e3600.bin||
+|e3800.bin||
+|e3900.bin||
+|e4000.bin||
+|e4010.bin||
+|e4020.bin||
+|e4100.bin||
+|e4101.bin||
+|e4200.bin||
+|e4201.bin||
+|e4210.bin||
+|e4211.bin||
+|e4212.bin|West Crossbell Highway Railroad|
+|e4213.bin||
+|e4300.bin||
+|e430b.bin||
+|e4310.bin||
+|e4320.bin||
+|e4400.bin||
+|e440b.bin||
+|e4500.bin||
+|e4600.bin||
+|e4700.bin||
+|e4800.bin|Orbal Train|
+|e4810.bin||
+|e4820.bin||
+|e4830.bin||
+|m0000.bin||
+|m0001.bin||
+|m0011.bin||
+|m0100.bin|Geofront - B Division|
+|m0101.bin|Geofront - B Division|
+|m0102.bin|Geofront - B Division|
+|m0200.bin|Geofront C-Division|
+|m0201.bin|Geofront C-Division|
+|m0202.bin|Geofront C-Division|
+|m0209.bin|Geofront C-Division|
+|m0300.bin|Geofront D-Division|
+|m0301.bin|Geofront D-Division|
+|m0302.bin|Geofront D-Division|
+|m0303.bin|Geofront D-Division|
+|m0304.bin||
+|m0309.bin|Geofront D-Division|
+|m0400.bin|Geofront|
+|m0401.bin|Geofront|
+|m1000.bin|The Tower of Stargaze|
+|m1010.bin|The Tower of Stargaze|
+|m1020.bin|The Tower of Stargaze - 1F|
+|m1030.bin|The Tower of Stargaze - 2F|
+|m1060.bin|The Tower of Stargaze - 4F|
+|m1070.bin|The Tower of Stargaze - 5F|
+|m1080.bin|The Tower of Stargaze - 6F|
+|m1090.bin|The Tower of Stargaze - Roof|
+|m1099.bin|The Tower of Stargaze - 7F|
+|m1140.bin|The Tower of Stargaze - 3F|
+|m1150.bin|Stargaze - Outer Wall Staircase|
+|m2000.bin|Temple of Moon - Room of Prayer|
+|m2010.bin|The Temple of Moon|
+|m2020.bin|Temple - Underground Graveyard|
+|m2030.bin|The Temple of Moon|
+|m2040.bin|The Temple of Moon|
+|m2050.bin|The Temple of Moon - Garden|
+|m2060.bin|The Temple of Moon - Roof|
+|m2099.bin|The Temple of Moon|
+|m3099.bin||
+|m4000.bin|Altair Lodge|
+|m4010.bin|Altair Lodge - 1st Floor|
+|m4020.bin|Altair Lodge - 1st Floor|
+|m4040.bin|Altair Lodge - Midpoint|
+|m4050.bin|Altair Lodge - 2nd Floor|
+|m4060.bin|Altair Lodge - 2nd Floor|
+|m4090.bin|Altair Lodge - Altar|
+|m4100.bin|Old Mine|
+|m4110.bin|Old Mine|
+|m4120.bin|Old Mine|
+|m4130.bin|Old Mine - Byroad|
+|m4140.bin|Old Mine - Byroad|
+|m4150.bin|Old Mine - Byroad|
+|m4160.bin|Old Mine - Byroad|
+|m4190.bin|Old Mine|
+|m4200.bin|Marshlands|
+|m4210.bin|Marshlands|
+|m4220.bin|Marshlands|
+|m4230.bin|Marshlands|
+|m4250.bin|Crimson Marsh|
+|m4290.bin|Marshlands|
+|m9000.bin|Azure Tree - Shrine 1|
+|m9001.bin|Azure Tree - Shrine 1|
+|m9002.bin|Azure Tree - Shrine 1|
+|m9003.bin|Azure Tree - Shrine 1|
+|m9004.bin|Azure Tree - Shrine 2|
+|m9005.bin|Azure Tree - Shrine 2|
+|m9006.bin|Azure Tree - Shrine 3|
+|m9007.bin|Azure Tree - Shrine 3|
+|m9008.bin|Azure Tree - Shrine 3|
+|m9009.bin||
+|m9010.bin||
+|m9011.bin|Farthest Road|
+|m9012.bin|Tree - Upper Reaches|
+|m9013.bin||
+|m9014.bin||
+|m9050.bin|Domain of Color|
+|m9051.bin|Domain of Color|
+|m9052.bin|Domain of Color|
+|m9060.bin|Domain of Shape|
+|m9061.bin|Domain of Shape|
+|m9062.bin|Domain of Shape|
+|m9070.bin|Domain of Arts|
+|m9071.bin|Domain of Arts|
+|m9072.bin|Domain of Arts|
+|m9080.bin|Domain of Command|
+|m9081.bin|Domain of Command|
+|m9082.bin|Domain of Command|
+|m9099.bin|Azure Tree - Shrine 2|
+|r0000.bin|East Crossbell Highway|
+|r0000_1.bin|East Crossbell Highway|
+|r0020.bin|East Crossbell Highway|
+|r0030.bin|East Crossbell Highway|
+|r0040.bin|East Crossbell Highway|
+|r0050.bin|East Crossbell Highway|
+|r0100.bin|Armorica Old Path|
+|r0110.bin|Armorica Old Path|
+|r0120.bin|Armorica Old Path|
+|r0200.bin|Boat Shed|
+|r0210.bin|Boat Shed|
+|r1000.bin|West Crossbell Highway|
+|r1010.bin|West Crossbell Highway|
+|r1020.bin|West Crossbell Highway|
+|r1030.bin|West Crossbell Highway|
+|r1040.bin|West Crossbell Highway|
+|r1050.bin|West Crossbell Highway|
+|r1060.bin|West Crossbell Highway|
+|r1070.bin|West Crossbell Highway Railroad|
+|r1080.bin|West Crossbell Highway Railroad|
+|r1500.bin|St. Ursula Byroad|
+|r1520.bin|St. Ursula Byroad|
+|r1530.bin|St. Ursula Byroad|
+|r1540.bin|St. Ursula Byroad|
+|r1580.bin|St. Ursula Byroad|
+|r1600.bin|St. Ursula Byroad|
+|r1610.bin|St. Ursula Byroad|
+|r2000.bin|Mainz Mountain Path|
+|r2010.bin|Mainz Mountain Path|
+|r2020.bin|Mainz Mountain Path|
+|r2030.bin|Mainz Mountain Path|
+|r203b.bin|Mainz Mountain Path|
+|r2040.bin|Mainz Mountain Path|
+|r2050.bin|Mainz Mountain Path|
+|r2060.bin|Mainz Mountain Path|
+|r2070.bin|Mainz Mountain Path|
+|r3000.bin|The Ancient Battlefield|
+|r3060.bin|The Ancient Battlefield|
+|r3070.bin|The Ancient Battlefield|
+|r3080.bin|The Ancient Battlefield|
+|r3100.bin|Underground Passage|
+|r3110.bin|Underground Passage|
+|r3120.bin|Underground Passage|
+|r4000.bin|Knox Woodland Path|
+|r4010.bin|Knox Woodland Path|
+|r4050.bin|Knox Woodlands|
+|r4060.bin|Knox Woodlands|
+|r4090.bin|Knox Woodlands|
+|t0000.bin|Armorica Village|
+|t0010.bin|Armorica Village|
+|t0020.bin|Armorica Village|
+|t0500.bin|Mining Town Mainz|
+|t0510.bin|Mainz - Mayor's Residence|
+|t0520.bin|Inn <Der Ziegel>|
+|t0530.bin|<Backerei General Store>|
+|t0600.bin|Mainz Mine|
+|t1000.bin|Michelam Health Resort|
+|t100b.bin|Michelam Health Resort|
+|t1010.bin|Michelam - Residences|
+|t101b.bin|Michelam - Residences|
+|t1020.bin|<Michelam - Arcade>|
+|t102b.bin|<Michelam - Arcade>|
+|t1030.bin|Michelam Health Resort|
+|t103b.bin|Michelam Health Resort|
+|t1040.bin|Restaurant <Fortuna>|
+|t104b.bin|Restaurant <Fortuna>|
+|t1050.bin|<Hotel Delphinia>|
+|t105b.bin|<Hotel Delphinia>|
+|t1060.bin|<Hotel Delphinia>|
+|t106b.bin|<Hotel Delphinia>|
+|t1070.bin||
+|t1080.bin|<Hotel Delphinia>|
+|t108b.bin|<Hotel Delphinia>|
+|t1090.bin|<Hotel Delphinia>|
+|t109b.bin|<Hotel Delphinia>|
+|t1100.bin|Chairman's Mansion|
+|t110b.bin|Chairman's Mansion|
+|t1110.bin||
+|t113b.bin|Chairman's Mansion|
+|t1300.bin|Michelam Wonderland|
+|t130b.bin|Michelam Wonderland|
+|t1310.bin|Bath House|
+|t1310_1.bin|Bath House|
+|t1320.bin|Baths - Reception/Changing Rooms|
+|t1330.bin|Ferris Wheel|
+|t1340.bin|Ferris Wheel|
+|t1350.bin|Horror Coaster|
+|t1360.bin|Horror Coaster|
+|t1370.bin|Rest Area|
+|t1380.bin|Fortune House|
+|t1390.bin||
+|t1400.bin|Mirror Castle|
+|t1401.bin|Mirror Castle|
+|t1402.bin|Mirror Castle|
+|t1403.bin|Mirror Castle|
+|t140b.bin|Mirror Castle|
+|t1490.bin|Mirror Castle|
+|t1500.bin|St. Ursula Medical College|
+|t1510.bin|Auberge <Le Rekuche>|
+|t1520.bin|Auberge <Le Rekuche>|
+|t1530.bin|Medical College - Reception Lounge|
+|t1540.bin|Medical College - 2F Ward|
+|t1550.bin|Medical College - 3F Ward|
+|t1560.bin|Medical College - Ward Elevator|
+|t1600.bin|St. Ursula Medical College|
+|t1650.bin|Research Building 4F|
+|t2000.bin|Bellguard Gate|
+|t2010.bin|Bellguard Gate|
+|t2020.bin|Bellguard Gate|
+|t2030.bin|Bellguard Gate|
+|t2100.bin|Bellguard Gate|
+|t210d.bin|Bellguard Gate|
+|t2500.bin|Tangram Gate|
+|t2510.bin|Tangram Gate|
+|t2520.bin|Tangram Gate|
+|t3000.bin|Rosenberg Studio|
+|t3010.bin|Rosenberg Studio|
+|t3510.bin|Crossbell Airport|
+|t3520.bin|Crossbell Airport|
+|t4000.bin|Crossbell Cathedral|
+|t4010.bin||
+|t4020.bin|Crossbell Cathedral|
+|t4030.bin||
+|t4100.bin|Crossbell Cathedral|
+|t5000.bin||
+|t6000.bin|Crossbell Police Academy|
+|t6010.bin|Crossbell Police Academy|
+|t6050.bin|Prison|
+|t6051.bin|Prison|
+|temp.bin||
